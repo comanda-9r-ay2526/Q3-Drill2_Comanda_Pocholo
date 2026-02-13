@@ -1,0 +1,7 @@
+.container {
+    padding: 50px;
+    margin-top: 20px;
+    border: 10px double #060700;
+    background: #f7f7f7;
+    text-align: center;
+}
